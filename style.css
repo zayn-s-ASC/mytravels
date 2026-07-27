@@ -1,0 +1,67 @@
+nav {
+   background-color: #FFFFFF;
+   padding: 5px;
+   display: flex;
+   justify-content: center;
+}
+.navitems {
+    margin-left: 80px;
+}
+h1 {
+    text-align: center;
+    color: #000000;
+    font-size: 50px;
+}
+.hometext {
+    text-align: center;
+    color: #000000;
+    font-size: 30px;
+    
+}
+.mainintro{
+    text-align: left;
+    font-size: 40px;
+}
+.homeimages{
+    width: 760px;
+    height:400px;
+    padding-right: 30px;
+}
+.homeplaces {
+    padding-left: 100px;
+    padding-bottom: 50px;
+}
+.homecityname {
+    font-size: 50px;
+    color: #000000;
+    text-align: left;
+    padding-top: 20px;
+}
+.londonhome{
+    background-color: #ababab;}
+.istanbulhome{
+    background-color: #a5f0bd;}
+.montrealhome{
+    background-color: #f0a5a5;}
+.specplaces {
+    padding-left: 100px;
+    padding-bottom: 50px;
+    padding-right: 50px;
+}
+.londonspec{
+    background-color: #ababab;}
+.istanbulspec{
+    background-color: #a5f0bd;}
+.spectext{
+    text-align: left;
+    font-size: 30px;
+}
+.speclist{
+    text-align: left;
+    font-size: 30px;
+    padding-left: 50px;
+}
+.dubaispec{
+    background-color: #f0a5a5;}
+.cairospec{
+    background-color: #f0e3a5;}
